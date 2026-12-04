@@ -253,6 +253,35 @@ its Derivatives in violation of them:
    with its donors, prospective donors, funders and auditors, and may publish it
    in aggregated form. Public identification of You requires Your consent.
 
+3. Protection of Recorded Persons: You may not use this work or its derivatives
+   (a) to identify or attempt to identify any person shown in the Data or the
+   owner or keeper of any vehicle shown in it, for example by reversing the
+   pixelation of faces and license plates, by biometric recognition, by matching
+   persons or vehicles across different recordings or by combining the Data with
+   other information, (b) to infer sensitive characteristics of persons shown in
+   the Data, such as ethnic origin, religion or health, or (c) for surveillance
+   of persons shown in the Data or to enforce rules against them, such as
+   traffic laws. This item does not restrict detecting and tracking road users
+   within a recording or recognizing their type, movement and behavior, for
+   example that a road user is a child or uses a wheelchair.
+
+4. Removal of Recordings: KE:SAI may list at [REMOVAL LIST URL] (the “Removal
+   List”) parts of the Data that it has removed from its own releases, or
+   replaced there by a corrected version, in order to protect the rights of a
+   person concerned or to comply with law. You may not keep, use or distribute a
+   listed part, including any copy or adapted version of it contained in a
+   derivative, for more than thirty (30) days after KE:SAI informed You of the
+   listing. Within that period You must delete the listed part from all copies
+   under Your control or replace it with the corrected version. This item does
+   not require You to delete or retrain a machine-learning model that was
+   trained before the end of that period, but a listed part may not be used for
+   further training. If You obtained the Data, or a derivative that contains
+   parts of it, from someone other than KE:SAI, You must register a contact
+   address with KE:SAI at [REGISTRATION URL] within thirty (30) days after You
+   obtained it. If You provide it to others, You must point them to this
+   registration. Obligations that data protection law imposes on You directly
+   remain unaffected.
+
 As used in this Attachment A, “work” means the Artifact, “derivatives” and
 “derivative work” mean Derivatives, “third parties” means Third Parties, and
 “sublicensees” includes all Third Party recipients of the Artifact or its
